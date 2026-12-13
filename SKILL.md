@@ -28,6 +28,13 @@ The look is the modern editorial paper-collage popularized by Vox explainers and
 like Stav Zilber / rom1trs: hand-cut paper cut-outs, torn edges, tape, halftone dots,
 newspaper clippings, bold flat color per beat, big cut-out headlines.
 
+## House adaptation — how lugas works
+
+- The ruling above is operational, not decorative: this skill runs Gemini-routed only and is quarantined from DoyanBelajar, BlockTruth and Paloetive production. Voice follows `~/workspace/doyanbelajar/GEMINI_TTS_RULES.md`; channel work uses real footage/public photos, never AI-generated visuals.
+- Projects live under ~/workspace (`out/<project>` inside a workspace project folder) — never /tmp.
+- Verify the assembled `final.mp4` yourself before reporting done: extract frames across the film AND transcribe its narration (faster-whisper, `~/workspace/whisper-venv`) and compare against the script in beats.json. A finished assemble script is not verification.
+- Show lugas drafts (beat map, bake-off, keyframes) as mp4/jpg previews in chat and report briefly in Indonesian; don't stall a non-channel piece waiting for replies he hasn't given.
+
 ## The core idea (read this first)
 
 The Vox collage look and the collage motion are **two different steps**:
@@ -46,8 +53,7 @@ between "a real Vox collage" and "a moving PowerPoint".
 
 ## Prerequisites (check, don't skip)
 
-- `echo "${ATLASCLOUD_API_KEY:+set}"` — if empty, tell the user to set it (get one at
-  https://www.atlascloud.ai/console/api-keys) and stop.
+- ~~`ATLASCLOUD_API_KEY`~~ — REMOVED by the RULING LUGAS above: never check for, buy or require an Atlas Cloud key. If a stage script refuses to run without it, stop and tell lugas — do not ask him for a key.
 - `command -v ffmpeg ffprobe` — required for assembly (`brew install ffmpeg` on macOS).
 - `python3 -c "import PIL"` — Pillow, for captions/watermark overlays.
 
